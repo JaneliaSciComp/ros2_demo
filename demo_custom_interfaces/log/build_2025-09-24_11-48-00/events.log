@@ -1,0 +1,320 @@
+[0.000000] (-) TimerEvent: {}
+[0.000710] (demo_custom_interfaces) JobQueued: {'identifier': 'demo_custom_interfaces', 'dependencies': OrderedDict()}
+[0.000859] (demo_custom_interfaces) JobStarted: {'identifier': 'demo_custom_interfaces'}
+[0.007837] (demo_custom_interfaces) JobProgress: {'identifier': 'demo_custom_interfaces', 'progress': 'cmake'}
+[0.009375] (demo_custom_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/base/demo_custom_interfaces', '-DCMAKE_INSTALL_PREFIX=/base/demo_custom_interfaces/install'], 'cwd': '/base/demo_custom_interfaces/build/demo_custom_interfaces', 'env': OrderedDict({'HOSTNAME': 'd659ccd7b3dd', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/base/locationtracker_interfaces/install/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/base', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/base/demo_custom_interfaces/install:/base/controller/install:/base/locationtracker/install:/base/locationtracker_interfaces/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/base/controller/install/bin:/opt/ros/jazzy/bin:/zenoh/target/release:/root/.pixi/bin:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/root/.pixi/bin:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/root/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/base/controller/install:/base/locationtracker_interfaces/install:/base/locationtracker/install:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/base/demo_custom_interfaces/build/demo_custom_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/base/controller/install/lib/python3.12/site-packages:/base/locationtracker_interfaces/install/lib/python3.12/site-packages:/base/locationtracker/install/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/base/locationtracker_interfaces/install:/base/controller/install:/base/locationtracker/install:/opt/ros/jazzy'}), 'shell': False}
+[0.071846] (demo_custom_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.100644] (-) TimerEvent: {}
+[0.113646] (demo_custom_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.123136] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.197404] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.201148] (-) TimerEvent: {}
+[0.207141] (demo_custom_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.208071] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.208341] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.214692] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.285509] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.294486] (demo_custom_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.295316] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.295739] (demo_custom_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.302147] (-) TimerEvent: {}
+[0.304124] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.403255] (-) TimerEvent: {}
+[0.415671] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.504180] (-) TimerEvent: {}
+[0.523962] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)\n'}
+[0.580702] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.603279] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.605576] (-) TimerEvent: {}
+[0.631194] (demo_custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.660460] (demo_custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.688607] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.706188] (-) TimerEvent: {}
+[0.713798] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.807162] (-) TimerEvent: {}
+[0.908157] (-) TimerEvent: {}
+[0.996852] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.009144] (-) TimerEvent: {}
+[1.110177] (-) TimerEvent: {}
+[1.211157] (-) TimerEvent: {}
+[1.312173] (-) TimerEvent: {}
+[1.314980] (demo_custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.413165] (-) TimerEvent: {}
+[1.431321] (demo_custom_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.437038] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.496720] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[1.514194] (-) TimerEvent: {}
+[1.616157] (-) TimerEvent: {}
+[1.718248] (-) TimerEvent: {}
+[1.720911] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.750250] (demo_custom_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.819178] (-) TimerEvent: {}
+[1.867515] (demo_custom_interfaces) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.868324] (demo_custom_interfaces) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_generator_c>;$<BUILD_INTERFACE:/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_generator_cpp>;$<BUILD_INTERFACE:/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_typesupport_introspection_cpp>;/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_generator_c;/base/demo_custom_interfaces/build/demo_custom_interfaces/rosidl_generator_py\n'}
+[1.868530] (demo_custom_interfaces) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.877501] (demo_custom_interfaces) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.877764] (demo_custom_interfaces) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[1.894734] (demo_custom_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.905510] (demo_custom_interfaces) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.920142] (-) TimerEvent: {}
+[1.974116] (demo_custom_interfaces) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.974403] (demo_custom_interfaces) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.983725] (demo_custom_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.000245] (demo_custom_interfaces) StdoutLine: {'line': b'-- Configuring done (2.0s)\n'}
+[2.021135] (-) TimerEvent: {}
+[2.122148] (-) TimerEvent: {}
+[2.122618] (demo_custom_interfaces) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[2.158835] (demo_custom_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /base/demo_custom_interfaces/build/demo_custom_interfaces\n'}
+[2.162932] (demo_custom_interfaces) CommandEnded: {'returncode': 0}
+[2.163448] (demo_custom_interfaces) JobProgress: {'identifier': 'demo_custom_interfaces', 'progress': 'build'}
+[2.164158] (demo_custom_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/base/demo_custom_interfaces/build/demo_custom_interfaces', '--', '-j14', '-l14'], 'cwd': '/base/demo_custom_interfaces/build/demo_custom_interfaces', 'env': OrderedDict({'HOSTNAME': 'd659ccd7b3dd', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/base/locationtracker_interfaces/install/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/base', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/base/demo_custom_interfaces/install:/base/controller/install:/base/locationtracker/install:/base/locationtracker_interfaces/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/base/controller/install/bin:/opt/ros/jazzy/bin:/zenoh/target/release:/root/.pixi/bin:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/root/.pixi/bin:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/root/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/base/controller/install:/base/locationtracker_interfaces/install:/base/locationtracker/install:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/base/demo_custom_interfaces/build/demo_custom_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/base/controller/install/lib/python3.12/site-packages:/base/locationtracker_interfaces/install/lib/python3.12/site-packages:/base/locationtracker/install/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/base/locationtracker_interfaces/install:/base/controller/install:/base/locationtracker/install:/opt/ros/jazzy'}), 'shell': False}
+[2.195682] (demo_custom_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[2.201454] (demo_custom_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_demo_custom_interfaces\n'}
+[2.223204] (-) TimerEvent: {}
+[2.290935] (demo_custom_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[2.291825] (demo_custom_interfaces) StdoutLine: {'line': b'creating demo_custom_interfaces.egg-info\n'}
+[2.307152] (demo_custom_interfaces) StdoutLine: {'line': b'writing demo_custom_interfaces.egg-info/PKG-INFO\n'}
+[2.308060] (demo_custom_interfaces) StdoutLine: {'line': b'writing dependency_links to demo_custom_interfaces.egg-info/dependency_links.txt\n'}
+[2.308799] (demo_custom_interfaces) StdoutLine: {'line': b'writing top-level names to demo_custom_interfaces.egg-info/top_level.txt\n'}
+[2.309322] (demo_custom_interfaces) StdoutLine: {'line': b"writing manifest file 'demo_custom_interfaces.egg-info/SOURCES.txt'\n"}
+[2.311289] (demo_custom_interfaces) StdoutLine: {'line': b'[  2%] Built target demo_custom_interfaces__rosidl_generator_type_description\n'}
+[2.323888] (demo_custom_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.324648] (-) TimerEvent: {}
+[2.332016] (demo_custom_interfaces) StdoutLine: {'line': b"reading manifest file 'demo_custom_interfaces.egg-info/SOURCES.txt'\n"}
+[2.332399] (demo_custom_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.332909] (demo_custom_interfaces) StdoutLine: {'line': b"writing manifest file 'demo_custom_interfaces.egg-info/SOURCES.txt'\n"}
+[2.351300] (demo_custom_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_demo_custom_interfaces_egg\n'}
+[2.425141] (-) TimerEvent: {}
+[2.489678] (demo_custom_interfaces) StdoutLine: {'line': b'[  6%] Built target demo_custom_interfaces__cpp\n'}
+[2.506204] (demo_custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/demo_custom_interfaces/msg/detail/bounding_box__description.c.o\x1b[0m\n'}
+[2.507044] (demo_custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/demo_custom_interfaces/msg/detail/bounding_box__type_support.c.o\x1b[0m\n'}
+[2.507372] (demo_custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/demo_custom_interfaces/msg/detail/bounding_box__functions.c.o\x1b[0m\n'}
+[2.508031] (demo_custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/demo_custom_interfaces/msg/detail/device_command__functions.c.o\x1b[0m\n'}
+[2.508430] (demo_custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/demo_custom_interfaces/msg/detail/device_command__description.c.o\x1b[0m\n'}
+[2.508742] (demo_custom_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/demo_custom_interfaces/msg/detail/device_command__type_support.c.o\x1b[0m\n'}
+[2.526167] (-) TimerEvent: {}
+[2.570876] (demo_custom_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libdemo_custom_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[2.596457] (demo_custom_interfaces) StdoutLine: {'line': b'[ 22%] Built target demo_custom_interfaces__rosidl_generator_c\n'}
+[2.608972] (demo_custom_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.610447] (demo_custom_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.611132] (demo_custom_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.611352] (demo_custom_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.611540] (demo_custom_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.611646] (demo_custom_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.627334] (-) TimerEvent: {}
+[2.728201] (-) TimerEvent: {}
+[2.738608] (demo_custom_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/demo_custom_interfaces/msg/device_command__type_support.cpp.o\x1b[0m\n'}
+[2.739294] (demo_custom_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/demo_custom_interfaces/msg/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[2.740437] (demo_custom_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/demo_custom_interfaces/msg/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[2.741051] (demo_custom_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/demo_custom_interfaces/msg/device_command__type_support.cpp.o\x1b[0m\n'}
+[2.756023] (demo_custom_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/demo_custom_interfaces/msg/detail/bounding_box__type_support.c.o\x1b[0m\n'}
+[2.758026] (demo_custom_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/demo_custom_interfaces/msg/detail/device_command__type_support.c.o\x1b[0m\n'}
+[2.758559] (demo_custom_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/demo_custom_interfaces/msg/detail/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[2.759280] (demo_custom_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/demo_custom_interfaces/msg/detail/device_command__type_support.cpp.o\x1b[0m\n'}
+[2.767830] (demo_custom_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/demo_custom_interfaces/msg/detail/dds_fastrtps/device_command__type_support.cpp.o\x1b[0m\n'}
+[2.768143] (demo_custom_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/demo_custom_interfaces/msg/detail/dds_fastrtps/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[2.794376] (demo_custom_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/demo_custom_interfaces/msg/detail/bounding_box__type_support_c.cpp.o\x1b[0m\n'}
+[2.796962] (demo_custom_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/demo_custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/demo_custom_interfaces/msg/detail/device_command__type_support_c.cpp.o\x1b[0m\n'}
+[2.802465] (demo_custom_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libdemo_custom_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.829225] (-) TimerEvent: {}
+[2.836336] (demo_custom_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking C shared library libdemo_custom_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.842807] (demo_custom_interfaces) StdoutLine: {'line': b'[ 68%] Built target demo_custom_interfaces__rosidl_typesupport_c\n'}
+[2.863826] (demo_custom_interfaces) StdoutLine: {'line': b'[ 68%] Built target demo_custom_interfaces__rosidl_typesupport_introspection_c\n'}
+[2.930166] (-) TimerEvent: {}
+[3.033158] (-) TimerEvent: {}
+[3.078416] (demo_custom_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libdemo_custom_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[3.104373] (demo_custom_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libdemo_custom_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.112821] (demo_custom_interfaces) StdoutLine: {'line': b'[ 72%] Built target demo_custom_interfaces__rosidl_typesupport_cpp\n'}
+[3.134201] (-) TimerEvent: {}
+[3.143774] (demo_custom_interfaces) StdoutLine: {'line': b'[ 72%] Built target demo_custom_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[3.163579] (demo_custom_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libdemo_custom_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.193722] (demo_custom_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libdemo_custom_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.201693] (demo_custom_interfaces) StdoutLine: {'line': b'[ 77%] Built target demo_custom_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[3.231771] (demo_custom_interfaces) StdoutLine: {'line': b'[ 77%] Built target demo_custom_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[3.235141] (-) TimerEvent: {}
+[3.241502] (demo_custom_interfaces) StdoutLine: {'line': b'[ 77%] Built target demo_custom_interfaces\n'}
+[3.251799] (demo_custom_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.336137] (-) TimerEvent: {}
+[3.407870] (demo_custom_interfaces) StdoutLine: {'line': b'[ 79%] Built target demo_custom_interfaces__py\n'}
+[3.421673] (demo_custom_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/demo_custom_interfaces/msg/_device_command_s.c.o\x1b[0m\n'}
+[3.422237] (demo_custom_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/demo_custom_interfaces/msg/_bounding_box_s.c.o\x1b[0m\n'}
+[3.437316] (-) TimerEvent: {}
+[3.519116] (demo_custom_interfaces) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library libdemo_custom_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[3.538180] (-) TimerEvent: {}
+[3.546896] (demo_custom_interfaces) StdoutLine: {'line': b'[ 86%] Built target demo_custom_interfaces__rosidl_generator_py\n'}
+[3.562486] (demo_custom_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/demo_custom_interfaces/_demo_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.563127] (demo_custom_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/demo_custom_interfaces/_demo_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.563399] (demo_custom_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/demo_custom_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/demo_custom_interfaces/_demo_custom_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.636065] (demo_custom_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.639164] (-) TimerEvent: {}
+[3.656933] (demo_custom_interfaces) StdoutLine: {'line': b'[ 95%] Built target demo_custom_interfaces_s__rosidl_typesupport_c\n'}
+[3.658232] (demo_custom_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.658813] (demo_custom_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.678609] (demo_custom_interfaces) StdoutLine: {'line': b'[100%] Built target demo_custom_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[3.680134] (demo_custom_interfaces) StdoutLine: {'line': b'[100%] Built target demo_custom_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[3.691492] (demo_custom_interfaces) CommandEnded: {'returncode': 0}
+[3.692665] (demo_custom_interfaces) JobProgress: {'identifier': 'demo_custom_interfaces', 'progress': 'install'}
+[3.696956] (demo_custom_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/base/demo_custom_interfaces/build/demo_custom_interfaces'], 'cwd': '/base/demo_custom_interfaces/build/demo_custom_interfaces', 'env': OrderedDict({'HOSTNAME': 'd659ccd7b3dd', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/base/locationtracker_interfaces/install/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/base', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/base/demo_custom_interfaces/install:/base/controller/install:/base/locationtracker/install:/base/locationtracker_interfaces/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/base/controller/install/bin:/opt/ros/jazzy/bin:/zenoh/target/release:/root/.pixi/bin:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/root/.pixi/bin:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/zenoh/target/release:/root/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/base/controller/install:/base/locationtracker_interfaces/install:/base/locationtracker/install:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/base/demo_custom_interfaces/build/demo_custom_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/base/controller/install/lib/python3.12/site-packages:/base/locationtracker_interfaces/install/lib/python3.12/site-packages:/base/locationtracker/install/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/base/locationtracker_interfaces/install:/base/controller/install:/base/locationtracker/install:/opt/ros/jazzy'}), 'shell': False}
+[3.701317] (demo_custom_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.702413] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/ament_index/resource_index/rosidl_interfaces/demo_custom_interfaces\n'}
+[3.704377] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/msg/BoundingBox.json\n'}
+[3.705760] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/msg/DeviceCommand.json\n'}
+[3.707091] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces\n'}
+[3.708066] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg\n'}
+[3.708821] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.709840] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail\n'}
+[3.710747] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__functions.h\n'}
+[3.711990] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__functions.c\n'}
+[3.713393] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__description.c\n'}
+[3.714576] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__struct.h\n'}
+[3.716111] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__type_support.c\n'}
+[3.717248] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__type_support.c\n'}
+[3.718450] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__functions.h\n'}
+[3.719831] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__functions.c\n'}
+[3.720924] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__description.c\n'}
+[3.722392] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__type_support.h\n'}
+[3.723824] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__struct.h\n'}
+[3.724984] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__type_support.h\n'}
+[3.726473] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/device_command.h\n'}
+[3.727665] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/bounding_box.h\n'}
+[3.729163] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/library_path.sh\n'}
+[3.730356] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/library_path.dsv\n'}
+[3.731817] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_generator_c.so\n'}
+[3.733718] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_generator_c.so" to ""\n'}
+[3.733977] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces\n'}
+[3.734355] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg\n'}
+[3.734677] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail\n'}
+[3.735120] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__rosidl_typesupport_fastrtps_c.h\n'}
+[3.736161] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__rosidl_typesupport_fastrtps_c.h\n'}
+[3.737474] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.738838] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[3.740121] (-) TimerEvent: {}
+[3.741095] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.741360] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces\n'}
+[3.741609] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg\n'}
+[3.742223] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/device_command.hpp\n'}
+[3.743300] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail\n'}
+[3.743750] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__type_support.hpp\n'}
+[3.745234] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__struct.hpp\n'}
+[3.746678] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__struct.hpp\n'}
+[3.748051] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__builder.hpp\n'}
+[3.749169] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__type_support.hpp\n'}
+[3.750439] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__traits.hpp\n'}
+[3.751593] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__traits.hpp\n'}
+[3.753080] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__builder.hpp\n'}
+[3.754444] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.755427] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/bounding_box.hpp\n'}
+[3.756657] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces\n'}
+[3.757067] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg\n'}
+[3.757400] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.758456] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail\n'}
+[3.758919] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.759937] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.761116] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/dds_fastrtps\n'}
+[3.761868] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.764406] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[3.764597] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces\n'}
+[3.764892] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg\n'}
+[3.765324] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail\n'}
+[3.765696] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__rosidl_typesupport_introspection_c.h\n'}
+[3.766940] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__type_support.c\n'}
+[3.768209] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__type_support.c\n'}
+[3.769317] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__rosidl_typesupport_introspection_c.h\n'}
+[3.770804] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.772172] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[3.773852] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.774258] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_c.so\n'}
+[3.775881] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[3.776126] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces\n'}
+[3.776395] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg\n'}
+[3.776888] (demo_custom_interfaces) StdoutLine: {'line': b'-- Up-to-date: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail\n'}
+[3.777206] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.778304] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/device_command__type_support.cpp\n'}
+[3.779770] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.780813] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/include/demo_custom_interfaces/demo_custom_interfaces/msg/detail/bounding_box__type_support.cpp\n'}
+[3.782289] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[3.784286] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[3.784539] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_cpp.so\n'}
+[3.786197] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[3.786480] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/pythonpath.sh\n'}
+[3.787452] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/pythonpath.dsv\n'}
+[3.788639] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces-0.0.0-py3.12.egg-info\n'}
+[3.789389] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[3.790831] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[3.792000] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[3.793135] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[3.794387] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces\n'}
+[3.795245] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[3.796552] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg\n'}
+[3.797415] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/_bounding_box.py\n'}
+[3.798531] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/_device_command_s.c\n'}
+[3.799914] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/_bounding_box_s.c\n'}
+[3.801275] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/__init__.py\n'}
+[3.802489] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/_device_command.py\n'}
+[3.803798] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/__init__.py\n'}
+[3.804791] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/_demo_custom_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[3.806433] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/_demo_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.807739] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_c.so\n'}
+[3.809069] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/_demo_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.810404] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.834079] (demo_custom_interfaces) StdoutLine: {'line': b"Listing '/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces'...\n"}
+[3.837120] (demo_custom_interfaces) StdoutLine: {'line': b"Compiling '/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/__init__.py'...\n"}
+[3.837446] (demo_custom_interfaces) StdoutLine: {'line': b"Listing '/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg'...\n"}
+[3.837779] (demo_custom_interfaces) StdoutLine: {'line': b"Compiling '/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/__init__.py'...\n"}
+[3.838113] (demo_custom_interfaces) StdoutLine: {'line': b"Compiling '/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/_bounding_box.py'...\n"}
+[3.838340] (demo_custom_interfaces) StdoutLine: {'line': b"Compiling '/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/msg/_device_command.py'...\n"}
+[3.838500] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.840048] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.840333] (-) TimerEvent: {}
+[3.840766] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[3.842462] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.842897] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_c.so\n'}
+[3.844766] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/python3.12/site-packages/demo_custom_interfaces/demo_custom_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[3.845048] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_generator_py.so\n'}
+[3.847231] (demo_custom_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/base/demo_custom_interfaces/install/lib/libdemo_custom_interfaces__rosidl_generator_py.so" to ""\n'}
+[3.847447] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/msg/BoundingBox.idl\n'}
+[3.848432] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/msg/DeviceCommand.idl\n'}
+[3.849682] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/msg/BoundingBox.msg\n'}
+[3.850714] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/msg/DeviceCommand.msg\n'}
+[3.852526] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/ament_index/resource_index/package_run_dependencies/demo_custom_interfaces\n'}
+[3.853916] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/ament_index/resource_index/parent_prefix_path/demo_custom_interfaces\n'}
+[3.854927] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/ament_prefix_path.sh\n'}
+[3.856059] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/ament_prefix_path.dsv\n'}
+[3.857250] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/path.sh\n'}
+[3.858191] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/environment/path.dsv\n'}
+[3.859520] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/local_setup.bash\n'}
+[3.860549] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/local_setup.sh\n'}
+[3.862058] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/local_setup.zsh\n'}
+[3.863143] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/local_setup.dsv\n'}
+[3.864532] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/package.dsv\n'}
+[3.866041] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/ament_index/resource_index/packages/demo_custom_interfaces\n'}
+[3.867478] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_generator_cExport.cmake\n'}
+[3.869083] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.870386] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.871761] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.873155] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_generator_cppExport.cmake\n'}
+[3.874520] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.876010] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.877352] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.878782] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.880060] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[3.881727] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.883215] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.884685] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.885823] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[3.887272] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.888587] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_generator_pyExport.cmake\n'}
+[3.890013] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/export_demo_custom_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.891243] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[3.892256] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.893591] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.894648] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.896185] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.897623] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.899059] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.900272] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfacesConfig.cmake\n'}
+[3.901549] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/cmake/demo_custom_interfacesConfig-version.cmake\n'}
+[3.902905] (demo_custom_interfaces) StdoutLine: {'line': b'-- Installing: /base/demo_custom_interfaces/install/share/demo_custom_interfaces/package.xml\n'}
+[3.905700] (demo_custom_interfaces) CommandEnded: {'returncode': 0}
+[3.935190] (demo_custom_interfaces) JobEnded: {'identifier': 'demo_custom_interfaces', 'rc': 0}
+[3.936548] (-) EventReactorShutdown: {}

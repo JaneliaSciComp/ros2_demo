@@ -1,0 +1,2 @@
+[console_scripts]
+preview = demo_cam_preview.preview:main

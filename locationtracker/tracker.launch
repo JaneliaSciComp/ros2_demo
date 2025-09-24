@@ -1,0 +1,17 @@
+from launch import LaunchDescription
+from launch_ros.actions import Node
+
+def generate_launch_description():
+    return LaunchDescription([
+        Node(
+            package='locationtracker',
+            executable='tracker',
+            name='tracker1',
+            parameters=[
+                {'device_id': 'mousecity_camera'},
+                {'yolo_model': '/base/locationtracker/mousecity_tracker.pt'}
+            ],
+            prefix='/base/.pixi/envs/default/bin/python3',  # 👈 Force Pixi’s Python
+            output='screen'
+        )
+    ])

@@ -1,0 +1,19 @@
+[0.261s] Invoking command in '/base/controller': PYTHONPATH=/base/controller/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/controller/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/controller build --build-base /base/controller/build/controller/build install --record /base/controller/build/controller/install.log --single-version-externally-managed install_data
+[0.341s] running egg_info
+[0.346s] writing build/controller/controller.egg-info/PKG-INFO
+[0.347s] writing dependency_links to build/controller/controller.egg-info/dependency_links.txt
+[0.348s] writing entry points to build/controller/controller.egg-info/entry_points.txt
+[0.348s] writing requirements to build/controller/controller.egg-info/requires.txt
+[0.349s] writing top-level names to build/controller/controller.egg-info/top_level.txt
+[0.359s] reading manifest file 'build/controller/controller.egg-info/SOURCES.txt'
+[0.361s] writing manifest file 'build/controller/controller.egg-info/SOURCES.txt'
+[0.361s] running build
+[0.361s] running build_py
+[0.361s] copying controller/controller.py -> /base/controller/build/controller/build/lib/controller
+[0.365s] running install
+[0.365s] running install_lib
+[0.369s] copying /base/controller/build/controller/build/lib/controller/controller.py -> /base/controller/install/lib/python3.12/site-packages/controller
+[0.370s] byte-compiling /base/controller/install/lib/python3.12/site-packages/controller/controller.py to controller.cpython-312.pyc
+[0.371s] running install_data
+[0.372s] error: can't copy 'launch/feeder.launch.py': doesn't exist or not a regular file
+[0.383s] Invoked command in '/base/controller' returned '1': PYTHONPATH=/base/controller/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/controller/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/controller build --build-base /base/controller/build/controller/build install --record /base/controller/build/controller/install.log --single-version-externally-managed install_data

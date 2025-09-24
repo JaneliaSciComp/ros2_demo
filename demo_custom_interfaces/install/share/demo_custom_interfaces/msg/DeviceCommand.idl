@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from demo_custom_interfaces/msg/DeviceCommand.msg
+// generated code does not contain a copyright notice
+
+
+module demo_custom_interfaces {
+  module msg {
+    struct DeviceCommand {
+      string device_id;
+
+      string command;
+
+      string param1key;
+
+      string param1val;
+
+      string param2key;
+
+      string param2val;
+    };
+  };
+};

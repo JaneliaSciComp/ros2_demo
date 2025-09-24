@@ -1,0 +1,27 @@
+from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration, TextSubstitution
+
+from launch_ros.actions import Node
+
+def generate_launch_description():
+   return LaunchDescription([
+      Node(
+         package='demo_cam_preview',
+         executable='preview',
+         name='preview1',
+         parameters=[
+            {'camera_src': '/base/demo_cam_preview/mousecity_short.mp4'},
+            {'timestamp_src': '/base/demo_cam_preview/mousecity_short_timestamp.json'},
+            {'device_id': 'mousecity_camera'},
+         ],
+            output={
+                'stdout': 'screen',
+                'stderr': 'screen',
+            }
+,
+         prefix=["sudo -E env \"PYTHONPATH=$PYTHONPATH\" \"LD_LIBRARY_PATH=$LD_LIBRARY_PATH\" \"PATH=$PATH\" \"USER=$USER\" "],
+         shell=True,
+)
+   ])
+

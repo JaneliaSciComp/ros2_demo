@@ -1,0 +1,37 @@
+running egg_info
+creating build/locationtracker/locationtracker.egg-info
+writing build/locationtracker/locationtracker.egg-info/PKG-INFO
+writing dependency_links to build/locationtracker/locationtracker.egg-info/dependency_links.txt
+writing entry points to build/locationtracker/locationtracker.egg-info/entry_points.txt
+writing requirements to build/locationtracker/locationtracker.egg-info/requires.txt
+writing top-level names to build/locationtracker/locationtracker.egg-info/top_level.txt
+writing manifest file 'build/locationtracker/locationtracker.egg-info/SOURCES.txt'
+reading manifest file 'build/locationtracker/locationtracker.egg-info/SOURCES.txt'
+writing manifest file 'build/locationtracker/locationtracker.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /base/locationtracker/build/locationtracker/build
+creating /base/locationtracker/build/locationtracker/build/lib
+creating /base/locationtracker/build/locationtracker/build/lib/locationtracker
+copying locationtracker/__init__.py -> /base/locationtracker/build/locationtracker/build/lib/locationtracker
+copying locationtracker/tracker.py -> /base/locationtracker/build/locationtracker/build/lib/locationtracker
+running install
+running install_lib
+creating /base/locationtracker/install/lib/python3.12/site-packages/locationtracker
+copying /base/locationtracker/build/locationtracker/build/lib/locationtracker/__init__.py -> /base/locationtracker/install/lib/python3.12/site-packages/locationtracker
+copying /base/locationtracker/build/locationtracker/build/lib/locationtracker/tracker.py -> /base/locationtracker/install/lib/python3.12/site-packages/locationtracker
+byte-compiling /base/locationtracker/install/lib/python3.12/site-packages/locationtracker/__init__.py to __init__.cpython-312.pyc
+byte-compiling /base/locationtracker/install/lib/python3.12/site-packages/locationtracker/tracker.py to tracker.cpython-312.pyc
+running install_data
+creating /base/locationtracker/install/share/ament_index
+creating /base/locationtracker/install/share/ament_index/resource_index
+creating /base/locationtracker/install/share/ament_index/resource_index/packages
+copying resource/locationtracker -> /base/locationtracker/install/share/ament_index/resource_index/packages
+copying package.xml -> /base/locationtracker/install/share/locationtracker
+creating /base/locationtracker/install/share/locationtracker/launch
+copying tracker.launch -> /base/locationtracker/install/share/locationtracker/launch
+running install_egg_info
+Copying build/locationtracker/locationtracker.egg-info to /base/locationtracker/install/lib/python3.12/site-packages/locationtracker-0.0.0-py3.12.egg-info
+running install_scripts
+Installing tracker script to /base/locationtracker/install/lib/locationtracker
+writing list of installed files to '/base/locationtracker/build/locationtracker/install.log'

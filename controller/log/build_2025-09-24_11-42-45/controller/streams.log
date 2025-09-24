@@ -1,0 +1,36 @@
+[0.268s] Invoking command in '/base/controller': PYTHONPATH=/base/controller/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/controller/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/controller build --build-base /base/controller/build/controller/build install --record /base/controller/build/controller/install.log --single-version-externally-managed install_data
+[0.349s] running egg_info
+[0.350s] creating build/controller/controller.egg-info
+[0.353s] writing build/controller/controller.egg-info/PKG-INFO
+[0.354s] writing dependency_links to build/controller/controller.egg-info/dependency_links.txt
+[0.355s] writing entry points to build/controller/controller.egg-info/entry_points.txt
+[0.355s] writing requirements to build/controller/controller.egg-info/requires.txt
+[0.356s] writing top-level names to build/controller/controller.egg-info/top_level.txt
+[0.356s] writing manifest file 'build/controller/controller.egg-info/SOURCES.txt'
+[0.365s] reading manifest file 'build/controller/controller.egg-info/SOURCES.txt'
+[0.366s] writing manifest file 'build/controller/controller.egg-info/SOURCES.txt'
+[0.366s] running build
+[0.367s] running build_py
+[0.367s] creating /base/controller/build/controller/build
+[0.368s] creating /base/controller/build/controller/build/lib
+[0.368s] creating /base/controller/build/controller/build/lib/controller
+[0.368s] copying controller/controller.py -> /base/controller/build/controller/build/lib/controller
+[0.371s] running install
+[0.374s] running install_lib
+[0.376s] creating /base/controller/install/lib/python3.12/site-packages/controller
+[0.376s] copying /base/controller/build/controller/build/lib/controller/controller.py -> /base/controller/install/lib/python3.12/site-packages/controller
+[0.377s] byte-compiling /base/controller/install/lib/python3.12/site-packages/controller/controller.py to controller.cpython-312.pyc
+[0.378s] running install_data
+[0.379s] creating /base/controller/install/share/ament_index
+[0.379s] creating /base/controller/install/share/ament_index/resource_index
+[0.379s] creating /base/controller/install/share/ament_index/resource_index/packages
+[0.379s] copying resource/controller -> /base/controller/install/share/ament_index/resource_index/packages
+[0.380s] copying package.xml -> /base/controller/install/share/controller
+[0.381s] creating /base/controller/install/share/controller/launch
+[0.381s] copying launch/controller.launch.py -> /base/controller/install/share/controller/launch
+[0.381s] running install_egg_info
+[0.387s] Copying build/controller/controller.egg-info to /base/controller/install/lib/python3.12/site-packages/controller-0.0.0-py3.12.egg-info
+[0.391s] running install_scripts
+[0.428s] Installing controller script to /base/controller/install/lib/controller
+[0.429s] writing list of installed files to '/base/controller/build/controller/install.log'
+[0.443s] Invoked command in '/base/controller' returned '0': PYTHONPATH=/base/controller/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/controller/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/controller build --build-base /base/controller/build/controller/build install --record /base/controller/build/controller/install.log --single-version-externally-managed install_data

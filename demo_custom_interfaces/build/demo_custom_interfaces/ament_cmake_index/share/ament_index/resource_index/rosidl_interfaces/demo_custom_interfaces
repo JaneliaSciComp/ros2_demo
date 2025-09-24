@@ -1,0 +1,4 @@
+msg/BoundingBox.idl
+msg/BoundingBox.msg
+msg/DeviceCommand.idl
+msg/DeviceCommand.msg

@@ -1,0 +1,35 @@
+running egg_info
+creating build/demo_cam_preview/demo_cam_preview.egg-info
+writing build/demo_cam_preview/demo_cam_preview.egg-info/PKG-INFO
+writing dependency_links to build/demo_cam_preview/demo_cam_preview.egg-info/dependency_links.txt
+writing entry points to build/demo_cam_preview/demo_cam_preview.egg-info/entry_points.txt
+writing requirements to build/demo_cam_preview/demo_cam_preview.egg-info/requires.txt
+writing top-level names to build/demo_cam_preview/demo_cam_preview.egg-info/top_level.txt
+writing manifest file 'build/demo_cam_preview/demo_cam_preview.egg-info/SOURCES.txt'
+reading manifest file 'build/demo_cam_preview/demo_cam_preview.egg-info/SOURCES.txt'
+writing manifest file 'build/demo_cam_preview/demo_cam_preview.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /base/demo_cam_preview/build/demo_cam_preview/build
+creating /base/demo_cam_preview/build/demo_cam_preview/build/lib
+creating /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview
+copying demo_cam_preview/preview.py -> /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview
+copying demo_cam_preview/__init__.py -> /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview
+running install
+running install_lib
+creating /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview
+copying /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview/preview.py -> /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview
+copying /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview/__init__.py -> /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview
+byte-compiling /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview/preview.py to preview.cpython-312.pyc
+byte-compiling /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /base/demo_cam_preview/install/share/ament_index
+creating /base/demo_cam_preview/install/share/ament_index/resource_index
+creating /base/demo_cam_preview/install/share/ament_index/resource_index/packages
+copying resource/demo_cam_preview -> /base/demo_cam_preview/install/share/ament_index/resource_index/packages
+copying package.xml -> /base/demo_cam_preview/install/share/demo_cam_preview
+running install_egg_info
+Copying build/demo_cam_preview/demo_cam_preview.egg-info to /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview-0.0.0-py3.12.egg-info
+running install_scripts
+Installing preview script to /base/demo_cam_preview/install/lib/demo_cam_preview
+writing list of installed files to '/base/demo_cam_preview/build/demo_cam_preview/install.log'

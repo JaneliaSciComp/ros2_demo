@@ -1,0 +1,34 @@
+[project]
+name = "ros2-demo"
+version = "0.1.0"
+channels = ["conda-forge"]
+platforms = ["linux-aarch64"]
+
+[dependencies]
+python = "3.12.*"
+pip = "*"
+numpy = "<2"
+dill = "*"
+matplotlib = "*"
+scipy = "*"
+
+[pypi-dependencies]
+opencv-python = "*"
+ultralytics = "*"
+torch = "*"
+torchvision = "*"
+
+[activation.env]
+AMENT_PREFIX_PATH = "/opt/ros/jazzy:/base/install"
+COLCON_PREFIX_PATH = "/base/install"
+PYTHONPATH = "/base/.pixi/envs/ros2-demo/lib/python3.12/site-packages:/base/install/lib/python3.12/site-packages"
+PATH = "/opt/ros/jazzy/bin:/base/install/bin:$PATH"
+
+[tasks]
+# Build all packages in workspace
+build = "colcon build --merge-install --event-handlers console_cohesion+"
+
+# Run each node individually
+[tasks.tracker]
+cmd = "bash -c 'source /opt/ros/jazzy/setup.bash && source /base/locationtracker/install/setup.bash && ros2 launch locationtracker tracker.launch'"
+

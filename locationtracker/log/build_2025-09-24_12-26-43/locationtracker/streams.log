@@ -1,0 +1,39 @@
+[0.253s] Invoking command in '/base/locationtracker': PYTHONPATH=/base/locationtracker/build/locationtracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/locationtracker/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/locationtracker build --build-base /base/locationtracker/build/locationtracker/build install --record /base/locationtracker/build/locationtracker/install.log --single-version-externally-managed install_data
+[0.329s] running egg_info
+[0.333s] creating build/locationtracker/locationtracker.egg-info
+[0.334s] writing build/locationtracker/locationtracker.egg-info/PKG-INFO
+[0.334s] writing dependency_links to build/locationtracker/locationtracker.egg-info/dependency_links.txt
+[0.335s] writing entry points to build/locationtracker/locationtracker.egg-info/entry_points.txt
+[0.335s] writing requirements to build/locationtracker/locationtracker.egg-info/requires.txt
+[0.335s] writing top-level names to build/locationtracker/locationtracker.egg-info/top_level.txt
+[0.336s] writing manifest file 'build/locationtracker/locationtracker.egg-info/SOURCES.txt'
+[0.345s] reading manifest file 'build/locationtracker/locationtracker.egg-info/SOURCES.txt'
+[0.346s] writing manifest file 'build/locationtracker/locationtracker.egg-info/SOURCES.txt'
+[0.346s] running build
+[0.346s] running build_py
+[0.346s] creating /base/locationtracker/build/locationtracker/build
+[0.347s] creating /base/locationtracker/build/locationtracker/build/lib
+[0.347s] creating /base/locationtracker/build/locationtracker/build/lib/locationtracker
+[0.347s] copying locationtracker/__init__.py -> /base/locationtracker/build/locationtracker/build/lib/locationtracker
+[0.347s] copying locationtracker/tracker.py -> /base/locationtracker/build/locationtracker/build/lib/locationtracker
+[0.353s] running install
+[0.355s] running install_lib
+[0.355s] creating /base/locationtracker/install/lib/python3.12/site-packages/locationtracker
+[0.356s] copying /base/locationtracker/build/locationtracker/build/lib/locationtracker/__init__.py -> /base/locationtracker/install/lib/python3.12/site-packages/locationtracker
+[0.356s] copying /base/locationtracker/build/locationtracker/build/lib/locationtracker/tracker.py -> /base/locationtracker/install/lib/python3.12/site-packages/locationtracker
+[0.358s] byte-compiling /base/locationtracker/install/lib/python3.12/site-packages/locationtracker/__init__.py to __init__.cpython-312.pyc
+[0.358s] byte-compiling /base/locationtracker/install/lib/python3.12/site-packages/locationtracker/tracker.py to tracker.cpython-312.pyc
+[0.360s] running install_data
+[0.360s] creating /base/locationtracker/install/share/ament_index
+[0.360s] creating /base/locationtracker/install/share/ament_index/resource_index
+[0.361s] creating /base/locationtracker/install/share/ament_index/resource_index/packages
+[0.361s] copying resource/locationtracker -> /base/locationtracker/install/share/ament_index/resource_index/packages
+[0.361s] copying package.xml -> /base/locationtracker/install/share/locationtracker
+[0.362s] creating /base/locationtracker/install/share/locationtracker/launch
+[0.362s] copying tracker.launch -> /base/locationtracker/install/share/locationtracker/launch
+[0.363s] running install_egg_info
+[0.368s] Copying build/locationtracker/locationtracker.egg-info to /base/locationtracker/install/lib/python3.12/site-packages/locationtracker-0.0.0-py3.12.egg-info
+[0.372s] running install_scripts
+[0.407s] Installing tracker script to /base/locationtracker/install/lib/locationtracker
+[0.408s] writing list of installed files to '/base/locationtracker/build/locationtracker/install.log'
+[0.422s] Invoked command in '/base/locationtracker' returned '0': PYTHONPATH=/base/locationtracker/build/locationtracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/locationtracker/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/locationtracker build --build-base /base/locationtracker/build/locationtracker/build install --record /base/locationtracker/build/locationtracker/install.log --single-version-externally-managed install_data

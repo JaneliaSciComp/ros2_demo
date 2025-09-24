@@ -1,0 +1,24 @@
+[0.393s] Invoking command in '/base/demo_cam_preview': PYTHONPATH=/base/demo_cam_preview/build/demo_cam_preview/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/demo_cam_preview/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/demo_cam_preview build --build-base /base/demo_cam_preview/build/demo_cam_preview/build install --record /base/demo_cam_preview/build/demo_cam_preview/install.log --single-version-externally-managed install_data
+[0.512s] running egg_info
+[0.519s] writing build/demo_cam_preview/demo_cam_preview.egg-info/PKG-INFO
+[0.520s] writing dependency_links to build/demo_cam_preview/demo_cam_preview.egg-info/dependency_links.txt
+[0.520s] writing entry points to build/demo_cam_preview/demo_cam_preview.egg-info/entry_points.txt
+[0.521s] writing requirements to build/demo_cam_preview/demo_cam_preview.egg-info/requires.txt
+[0.521s] writing top-level names to build/demo_cam_preview/demo_cam_preview.egg-info/top_level.txt
+[0.534s] reading manifest file 'build/demo_cam_preview/demo_cam_preview.egg-info/SOURCES.txt'
+[0.536s] writing manifest file 'build/demo_cam_preview/demo_cam_preview.egg-info/SOURCES.txt'
+[0.536s] running build
+[0.536s] running build_py
+[0.537s] copying demo_cam_preview/preview.py -> /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview
+[0.542s] running install
+[0.544s] running install_lib
+[0.550s] copying /base/demo_cam_preview/build/demo_cam_preview/build/lib/demo_cam_preview/preview.py -> /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview
+[0.552s] byte-compiling /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview/preview.py to preview.cpython-312.pyc
+[0.554s] running install_data
+[0.556s] running install_egg_info
+[0.561s] removing '/base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview-0.0.0-py3.12.egg-info' (and everything under it)
+[0.563s] Copying build/demo_cam_preview/demo_cam_preview.egg-info to /base/demo_cam_preview/install/lib/python3.12/site-packages/demo_cam_preview-0.0.0-py3.12.egg-info
+[0.571s] running install_scripts
+[0.624s] Installing preview script to /base/demo_cam_preview/install/lib/demo_cam_preview
+[0.626s] writing list of installed files to '/base/demo_cam_preview/build/demo_cam_preview/install.log'
+[0.648s] Invoked command in '/base/demo_cam_preview' returned '0': PYTHONPATH=/base/demo_cam_preview/build/demo_cam_preview/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/base/demo_cam_preview/install/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/demo_cam_preview build --build-base /base/demo_cam_preview/build/demo_cam_preview/build install --record /base/demo_cam_preview/build/demo_cam_preview/install.log --single-version-externally-managed install_data

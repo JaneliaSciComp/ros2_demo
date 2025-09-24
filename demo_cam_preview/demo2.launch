@@ -1,0 +1,27 @@
+from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration, TextSubstitution
+
+from launch_ros.actions import Node
+
+def generate_launch_description():
+   return LaunchDescription([
+      Node(
+         package='demo_cam_preview',
+         executable='preview',
+         name='preview2',
+         parameters=[
+            {'camera_src': '/opt/NAS/VBS/ratcity_videos/FLIR_23012013_20231006_1425_1.mp4'},
+            {'timestamp_src': '/opt/NAS/VBS/ratcity_videos/FLIR_23012013_20231006_1425_1_timestamp.json'},
+            {'device_id': 'FLIR_23012013'},
+         ],
+            output={
+                'stdout': 'screen',
+                'stderr': 'screen',
+            }
+,
+         prefix=["sudo -E env \"PYTHONPATH=$PYTHONPATH\" \"LD_LIBRARY_PATH=$LD_LIBRARY_PATH\" \"PATH=$PATH\" \"USER=$USER\" "],
+         shell=True,
+)
+   ])
+

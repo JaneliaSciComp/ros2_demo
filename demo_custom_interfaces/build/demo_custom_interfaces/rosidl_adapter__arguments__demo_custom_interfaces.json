@@ -1,0 +1,7 @@
+{
+  "package_name": "demo_custom_interfaces",
+  "non_idl_tuples": [
+    "/base/demo_custom_interfaces:msg/BoundingBox.msg",
+    "/base/demo_custom_interfaces:msg/DeviceCommand.msg"
+  ]
+}
